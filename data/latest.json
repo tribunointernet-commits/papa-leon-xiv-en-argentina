@@ -1,11 +1,18 @@
 {
-  "updated_at": "2026-12-04T17:57:27Z",
+  "updated_at": "2026-12-05T00:31:53Z",
   "source": "https://www.eltribuno.com/ttag/el-papa-leon-xiv-en-la-argentina",
   "sources": [
     "https://www.eltribuno.com/ttag/el-papa-leon-xiv-en-la-argentina",
     "https://www.eltribuno.com/ttag/papa-leon-xiv-en-argentina"
   ],
   "items": [
+    {
+      "url": "https://www.eltribuno.com/nacionales/2026-12-4-18-49-0-la-carta-del-papa-a-milei-le-agradecio-por-el-desarrollo-pacifico-y-seguro-de-su-visita-a-argentina",
+      "title": "La carta del Papa a Milei: le agradeció por “el desarrollo pacífico y seguro” de su visita a Argentina",
+      "summary": "El papa León XIV le agradeció al presidente Javier Milei el desarrollo pacífico y seguro de su visita a la Argentina y pidió que el país siga siendo “tierra de encuentro y fraternidad”.",
+      "image": "https://uscdn.eltribuno.com/122026/1796421641445.jpg",
+      "published_at": "2026-12-04T22:00:00Z"
+    },
     {
       "url": "https://www.eltribuno.com/salta/2026-11-14-20-45-0-francisco-podia-decir-las-mismas-cosas-que-este-papa-y-era-mas-criticado",
       "title": "&quot;Francisco podía decir las mismas cosas que este Papa y era más criticado&quot;",
@@ -33,13 +40,6 @@
       "summary": "Por Julio Raúl Méndez. Presbítero de la Arquidiócesis de Salta.",
       "image": "https://uscdn.eltribuno.com/112026/1794697942355.jpg",
       "published_at": "2026-11-14T23:15:00Z"
-    },
-    {
-      "url": "https://www.eltribuno.com/salta/2026-11-14-20-3-0-ahora-para-nosotros-es-todo-un-desafio-lo-que-se-viene-hacia-adelante",
-      "title": "Monseñor Mario Antonio Cargnello: &quot;Ahora para nosotros es todo un desafío lo que se viene hacia adelante&quot;",
-      "summary": "El arzobispo de Salta destacó la multitudinaria respuesta popular, el mensaje de unidad y paz de León XIV y los desafíos que enfrenta la Iglesia. Además, habló de su futuro y de la posibilidad de regresar a Catamarca.",
-      "image": "https://uscdn.eltribuno.com/112026/1794697403040.jpg",
-      "published_at": "2026-11-14T23:06:00Z"
     }
   ]
 }
